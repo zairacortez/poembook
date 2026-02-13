@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red's Poem Book</title>
+    <link rel="stylesheet" href="red.css">
+
+</head>
+
+<body>
+    <div class="book-container">
+
+      <div class="hamburger heart" id="hamburger">♥</div>
+
+      <div class="page" id="poem-display">
+         <div class="page-inner"></div>
+      </div>
+
+      <div class="controls">
+         <button id="prev-btn">Previous</button>
+         <button id="next-btn">Next</button>
+
+         <label class="toggle-switch">
+           <input type="checkbox" id="mode-toggle">
+           <span class="slider">
+             <span class="icon sun">☀️</span>
+             <span class="icon moon">🌙</span>
+           </span>
+         </label>
+      </div>
+
+      <div id="toc" class="toc hidden"></div>
+
+    </div>
+
+    <script src="laxx.js"></script>
+
+</body>
+
+</html>
